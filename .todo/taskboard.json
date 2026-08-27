@@ -2,7 +2,8 @@
   "sections": [
     {
       "name": "In Development",
-      "colorId": "blue"
+      "colorId": "blue",
+      "hidden": true
     },
     {
       "name": "In Review",
