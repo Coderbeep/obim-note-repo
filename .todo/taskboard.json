@@ -1,0 +1,34 @@
+{
+  "sections": [
+    {
+      "name": "In Development",
+      "colorId": "blue"
+    },
+    {
+      "name": "In Review",
+      "colorId": "slate"
+    },
+    {
+      "name": "To Assign",
+      "colorId": "rose"
+    }
+  ],
+  "taskOrder": [
+    "Untitled Folder/Untitled 2 2.md",
+    "Tasks/Untitled 2.md",
+    "Tasks/PuYun-LDM 1.md",
+    "Tasks/Totally new task to do.md",
+    "Tasks/Not so much important task, but still.md",
+    "attachments/This is a completely new task.md",
+    "attachments/New task.md",
+    "attachments/Adam Optimizer.md",
+    "attachments/Simulated annealing.md",
+    "Tasks/This is a new task.md",
+    "attachments/PuYun-LDM.md",
+    "attachments/Obim development.md",
+    "attachments/Simulated annealing 1.md",
+    "Tasks/ERA - more variables on input.md",
+    "Tasks/Improve the UX of the application.md",
+    "Tasks/This is another task.md"
+  ]
+}
