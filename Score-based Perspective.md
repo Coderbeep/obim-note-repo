@@ -1,5 +1,6 @@
 ---
 task-completed: true
+task-priority: low
 ---
 
 ## Shift: From HVAEs to DDPMs

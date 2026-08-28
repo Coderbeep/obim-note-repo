@@ -6,4 +6,4 @@
 [Spotkanie 24.08](Spotkanie 24.08.md)[Principles of Diffusion Models](Principles of Diffusion Models.md)
 
 this is the change of the file
-dasdasds
+dasdasdsdsdasdas

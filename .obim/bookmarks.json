@@ -1,12 +1,3 @@
 {
-  "items": [
-    {
-      "type": "file",
-      "path": "Things to read!.md"
-    },
-    {
-      "type": "file",
-      "path": "Partition function.md"
-    }
-  ]
+  "items": []
 }
